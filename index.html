@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Objectifs 2027 – Équipe agence</title>
+<style>
+  :root { --ink:#1c2430; --muted:#5d6878; --line:#d9dee6; --bg:#f4f6f9; --card:#fff; --accent:#0b5cad; --ok:#1a7f4b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", system-ui, -apple-system, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  header { position:sticky; top:0; z-index:5; background:var(--card); border-bottom:1px solid var(--line); padding:12px 20px; }
+  header h1 { margin:0 0 8px; font-size:18px; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; }
+  nav a { text-decoration:none; color:var(--accent); border:1px solid var(--line); border-radius:999px; padding:5px 14px; font-size:14px; background:var(--bg); }
+  nav a:hover, nav a:focus { border-color:var(--accent); outline:none; }
+  main { max-width:1000px; margin:0 auto; padding:20px; }
+  section { scroll-margin-top:110px; margin-bottom:36px; }
+  h2 { font-size:20px; margin:0 0 4px; }
+  .role { color:var(--muted); font-size:14px; margin:0 0 12px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  th, td { text-align:left; vertical-align:top; padding:12px 14px; border-bottom:1px solid var(--line); }
+  tr:last-child td { border-bottom:none; }
+  th { background:#eaeef4; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  td.rub { width:28%; font-weight:600; font-size:14px; }
+  td.txt { font-size:15px; white-space:pre-line; }
+  td.act { width:120px; text-align:right; }
+  button { font:inherit; font-size:14px; font-weight:600; cursor:pointer; color:#fff; background:var(--accent); border:2px solid var(--accent); border-radius:6px; padding:8px 16px; min-width:96px; }
+  button:hover { filter:brightness(1.1); }
+  button:focus { outline:3px solid #9cc4ee; outline-offset:2px; }
+  tr.done td { background:#f0f8f3; }
+  tr.done button { background:var(--ok); border-color:var(--ok); }
+  @media (max-width:700px) {
+    table, tbody, tr, td { display:block; width:100% !important; }
+    thead { display:none; }
+    td { border-bottom:none; padding:8px 14px; }
+    tr { border-bottom:1px solid var(--line); padding:6px 0; }
+    td.act { text-align:left; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Objectifs 2027 – texte à copier par rubrique</h1>
+  <nav id="nav"></nav>
+</header>
+<main id="main"></main>
+
+<script>
+const STD = [
+  "Atteinte des objectifs de production ou de résultats assignés",
+  "Contribution à l'amélioration de l'expérience client et de l'efficacité des processus",
+  "Développement et qualité du portefeuille géré (clients, positions ou créances)",
+  "Esprit d'équipe, discrétion et respect de la confidentialité",
+  "Professionnalisme dans toutes les interactions (clients, contreparties, débiteurs)",
+  "Qualité et exactitude des opérations réalisées",
+  "Respect strict des procédures métiers, des limites et du cadre réglementaire",
+  "Volume et qualité des opérations traitées"
+];
+
+const ADJ = [
+  "Atteinte des objectifs individuels de production ou de résultats",
+  "Contribution active aux actions d'amélioration des pratiques métiers et de la qualité de service",
+  "Contribution à la performance collective de l'unité",
+  "Esprit d'équipe, coopération et appui aux collègues",
+  "Fiabilité et exactitude des opérations réalisées",
+  "Posture professionnelle et exemplarité vis-à-vis de l'équipe",
+  "Qualité du portefeuille géré et de la relation avec les clients ou contreparties",
+  "Respect des procédures, des délégations et des limites applicables à l'activité"
+];
+
+const EMPLOYES = [
+  {
+    nom: "Atef Ben Saad", role: "Chargé de clientèle", rubriques: STD,
+    textes: [
+      "Objectifs assignés : 60 entrées en relation particuliers ; 5 entrées en relation personnes morales ; déblocages crédit consommation : 800 000 ; crédit immobilier : 300 000 ; crédit d'investissement : 100 000 ; escompte additionnel : 200 000 ; crédit de gestion : 200 000 ; EPS : 200 000 ; épargne additionnelle : 400 000.\nPriorités : cibler des entrées en relation particuliers de qualité, prioriser les dépôts des personnes physiques, suivre les comptes gelés et réactiver le portefeuille ou, à défaut, procéder aux clôtures de comptes. Un soutien hebdomadaire et un suivi mensuel des objectifs auront lieu.",
+      "Éduquer les clients à la prise de rendez-vous pour toutes leurs demandes afin de fluidifier l'accueil en agence. Orienter systématiquement les clients vers les canaux digitaux pour les opérations courantes. Informer le client de l'état d'avancement de son dossier et remonter à la hiérarchie les dysfonctionnements constatés.",
+      "Réactiver les comptes clients inactifs par des actions de relance ciblées. Développer l'équipement des clients existants (épargne, monétique, crédits) et fidéliser les meilleurs clients par un contact régulier. Suivre de près les impayés et dépassements, et régulariser les situations irrégulières dès leur apparition. Le portefeuille fera l'objet d'une revue trimestrielle.",
+      "Former et accompagner le binôme afin d'assurer la continuité du service en cas d'absence. Être présent et disponible pour l'équipe, partager l'information utile et contribuer à l'atteinte des objectifs collectifs de l'agence. Observer une discrétion totale sur les informations relatives aux clients et à la banque.",
+      "Adopter en toutes circonstances une attitude courtoise, une écoute active et une présentation soignée. Fournir au client une information claire et exacte sur les produits, les conditions et les délais, et tenir les engagements pris. Gérer les réclamations et les situations de recouvrement avec calme, fermeté et respect.",
+      "Réduire le délai de réponse aux clients et traiter toutes les demandes dans un délai maximum de 24 heures. Vérifier la complétude et la conformité des dossiers avant leur transmission afin d'éviter les rejets et les retours. Viser zéro erreur de saisie sur les opérations réalisées. Un contrôle mensuel des délais de traitement sera effectué.",
+      "Tolérance zéro pour tout non-respect des procédures, des délégations de pouvoirs et des limites autorisées. Veiller au strict respect de la confidentialité et du secret bancaire. Tenir à jour les dossiers clients (KYC) et appliquer rigoureusement les règles de conformité et de lutte contre le blanchiment. Les contrôles feront l'objet d'une revue trimestrielle.",
+      "Traiter 100 % des opérations de manière complète dans un délai de 24 heures à compter de la date de réception de la demande. N'accepter aucun dossier tant qu'il n'est pas complet : vérifier les pièces à la réception et indiquer immédiatement au client les éléments manquants. Le respect des délais fera l'objet d'un suivi mensuel."
+    ]
+  },
+  {
+    nom: "Nouhé Brigui", role: "Caisse / guichet", rubriques: STD,
+    textes: [
+      "Réaliser des entrées en relation de qualité, en se focalisant sur les dépôts et la collecte. Bien équiper les clients dès l'ouverture du compte (carte, banque digitale, épargne). Détecter au guichet les opportunités commerciales et les orienter vers le chargé de clientèle. Un suivi mensuel des réalisations sera effectué.",
+      "Assurer un bon contact avec le client et satisfaire ses demandes dans les plus brefs délais. Orienter les clients vers les canaux digitaux et les automates pour les opérations courantes. Signaler à la hiérarchie les dysfonctionnements constatés et proposer des améliorations.",
+      "Se focaliser sur le développement du portefeuille de l'agence tout en maintenant l'existant. Contribuer à la fidélisation des clients par un accueil de qualité et un contact régulier. Signaler les comptes inactifs ou en situation irrégulière en vue de leur réactivation ou de leur régularisation.",
+      "Assurer au moins 6 actions d'appui documentées en 2027 : remplacement d'un collègue à la caisse ou partage de bonnes pratiques en réunion d'agence. Faire preuve de disponibilité et de solidarité envers l'équipe. Observer une discrétion totale sur les informations relatives aux clients et à la banque. Un point trimestriel sera fait sur les actions d'appui réalisées.",
+      "Accueillir chaque client avec courtoisie, écoute et une présentation soignée. Fournir une information claire et exacte, et orienter le client vers le bon interlocuteur lorsque la demande dépasse ses attributions. Gérer les réclamations et les situations tendues avec calme et respect.",
+      "Aucun écart de caisse n'est toléré. Vérifier systématiquement l'identité du client, les montants et les signatures avant validation de chaque opération. Procéder à l'arrêté de caisse quotidien avec rigueur. Des contrôles de caisse inopinés seront effectués chaque mois.",
+      "Aucune anomalie majeure n'est tolérée. Respecter strictement les procédures de caisse, les plafonds d'encaisse et les délégations de pouvoirs. Appliquer rigoureusement les règles de conformité et de lutte contre le blanchiment, notamment sur les opérations en espèces. Les contrôles feront l'objet d'une revue trimestrielle.",
+      "Réduire l'attente des clients au guichet, surtout pendant les heures de pointe. Traiter les opérations le jour même, avec rapidité et sans erreur. Anticiper les périodes d'affluence (fins de mois, jours de paie) en préparant la caisse en conséquence. Un suivi mensuel sera effectué."
+    ]
+  },
+  {
+    nom: "Siwar Aweti", role: "Conseillère commerciale", rubriques: STD,
+    textes: [
+      "Cibler les membres de la famille de nos clients pour réaliser des entrées en relation, tout en assurant le rapprochement familial sur le SI. Privilégier des entrées en relation de qualité, avec domiciliation de revenus. Un suivi mensuel des réalisations sera effectué.",
+      "Assurer un bon contact avec le client et satisfaire ses demandes dans les plus brefs délais. Informer le client de l'avancement de son dossier et l'orienter vers les canaux digitaux pour les opérations courantes.",
+      "Équiper les clients, en priorité les nouvelles entrées en relation, avec un taux d'équipement minimum de 80 %. Proposer systématiquement carte, banque digitale et épargne dès l'ouverture du compte. Le taux d'équipement fera l'objet d'un suivi trimestriel.",
+      "Collaborer activement avec les collègues et assurer la continuité du service en cas d'absence. Partager l'information utile à l'équipe. Observer une discrétion totale sur les informations relatives aux clients et à la banque.",
+      "Adopter en toutes circonstances une attitude courtoise, une écoute active et une présentation soignée. Fournir une information claire et exacte, et tenir les engagements pris envers le client. Gérer les réclamations avec calme et respect.",
+      "Vérifier la complétude et la conformité des dossiers avant leur transmission afin d'éviter les rejets. Viser zéro erreur de saisie, notamment sur les données clients renseignées dans le SI. Un contrôle mensuel par échantillonnage sera effectué.",
+      "Aucune anomalie majeure n'est tolérée. Tenir à jour les dossiers clients (KYC) et appliquer rigoureusement les règles de conformité et de lutte contre le blanchiment. Respecter strictement le secret bancaire.",
+      "Traiter les demandes dans un délai maximum de 24 heures à compter de leur réception. N'accepter que des dossiers complets. Le respect des délais fera l'objet d'un suivi mensuel."
+    ]
+  },
+  {
+    nom: "Zied Hobby", role: "Conseiller commercial", rubriques: STD,
+    textes: [
+      "Gagner en efficacité commerciale : réaliser des entrées en relation de qualité en ciblant l'entourage familial de nos clients, avec rapprochement familial sur le SI. Planifier chaque semaine ses actions de prospection et de relance. Un suivi mensuel des réalisations sera effectué.",
+      "Répondre aux demandes des clients avec plus de réactivité, dans les plus brefs délais. Traiter chaque demande en une seule fois, sans relance du client. Orienter les clients vers les canaux digitaux pour les opérations courantes.",
+      "Équiper les clients, en priorité les nouvelles entrées en relation, avec un taux d'équipement minimum de 80 %. Relancer les clients existants sous-équipés. Le taux d'équipement fera l'objet d'un suivi trimestriel.",
+      "Faire preuve de disponibilité et de solidarité envers l'équipe, et assurer le remplacement des collègues en cas de besoin. Contribuer aux objectifs collectifs de l'agence. Observer une discrétion totale sur les informations relatives aux clients et à la banque.",
+      "Accueillir chaque client avec courtoisie et écoute. Fournir des réponses claires et exactes, et respecter les engagements et les délais annoncés. Garder son calme et sa maîtrise dans les situations difficiles.",
+      "Organiser son travail pour traiter les opérations correctement dès la première fois. Vérifier les dossiers avant transmission afin d'éviter les rejets et les retours. Un contrôle mensuel par échantillonnage sera effectué.",
+      "Aucune anomalie majeure n'est tolérée. Appliquer rigoureusement les procédures, les règles de conformité et de lutte contre le blanchiment. Tenir à jour les dossiers clients (KYC) et respecter le secret bancaire.",
+      "Augmenter le volume d'opérations traitées par jour sans dégrader la qualité. Traiter les demandes dans un délai maximum de 24 heures et ne laisser aucune instance en fin de semaine. Un suivi mensuel des délais et des instances sera effectué."
+    ]
+  },
+  {
+    nom: "Youssef Zekri", role: "Adjoint au directeur d'agence", rubriques: ADJ,
+    textes: [
+      "Atteindre les objectifs individuels assignés et concrétiser la signature d'un minimum de 2 nouvelles conventions. Prospecter activement les entreprises et organismes de la zone de l'agence. Un suivi mensuel des réalisations sera effectué.",
+      "Assurer l'animation commerciale avec l'équipe et le suivi du recouvrement. Organiser un point commercial hebdomadaire avec l'équipe. Un point mensuel sur le recouvrement sera tenu avec le directeur d'agence.",
+      "Booster et orienter l'équipe en cas de besoin, la former et la cadrer tout au long de l'année. Suivre l'avancement des objectifs de chaque collaborateur et proposer des actions correctives en cas d'écart. Un bilan trimestriel de la performance de l'agence sera réalisé.",
+      "Partager les bonnes pratiques avec l'équipe et accompagner chaque collaborateur jusqu'à l'autonomie. Rester disponible pour appuyer les collègues sur les dossiers complexes.",
+      "Assurer le suivi, au sein de l'agence, de toutes les opérations effectuées par l'équipe. Contrôler quotidiennement les opérations sensibles et faire régulariser sans délai les anomalies relevées. Un reporting mensuel des anomalies sera établi.",
+      "Assurer l'intérim du directeur d'agence sans aucune rupture de l'activité ni des contrôles : l'agence doit continuer à fonctionner normalement pendant l'intérim. Faire preuve d'exemplarité devant l'équipe en matière de ponctualité, de rigueur et de comportement.",
+      "Maintenir le niveau actuel des CDL de l'agence tout en contribuant à le baisser. Organiser au minimum un rendez-vous par semaine avec les clients importants et fidéliser les clients à haut potentiel. L'évolution des CDL fera l'objet d'un suivi mensuel.",
+      "Exercer ses pouvoirs dans le strict respect des délégations et contribuer au contrôle permanent de l'agence. Veiller à l'application des procédures par l'ensemble de l'équipe. Les contrôles feront l'objet d'une revue trimestrielle."
+    ]
+  }
+];
+
+function copier(texte, bouton) {
+  const ok = () => {
+    bouton.textContent = "Copié ✓";
+    bouton.closest("tr").classList.add("done");
+    setTimeout(() => { bouton.textContent = "Copier"; }, 1500);
+  };
+  const secours = () => {
+    const ta = document.createElement("textarea");
+    ta.value = texte;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); ok(); } catch (e) { bouton.textContent = "Échec"; }
+    document.body.removeChild(ta);
+    bouton.focus();
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(texte).then(ok, secours);
+  } else {
+    secours();
+  }
+}
+
+const nav = document.getElementById("nav");
+const main = document.getElementById("main");
+
+EMPLOYES.forEach((e, i) => {
+  const id = "emp" + (i + 1);
+  const a = document.createElement("a");
+  a.href = "#" + id;
+  a.textContent = (i + 1) + ". " + e.nom;
+  nav.appendChild(a);
+
+  const s = document.createElement("section");
+  s.id = id;
+  const h = document.createElement("h2");
+  h.textContent = (i + 1) + ". " + e.nom;
+  const r = document.createElement("p");
+  r.className = "role";
+  r.textContent = e.role;
+  const t = document.createElement("table");
+  t.innerHTML = "<thead><tr><th>Rubrique</th><th>Texte à coller</th><th></th></tr></thead>";
+  const tb = document.createElement("tbody");
+
+  e.rubriques.forEach((titre, j) => {
+    const tr = document.createElement("tr");
+    const c1 = document.createElement("td");
+    c1.className = "rub";
+    c1.textContent = (j + 1) + ". " + titre;
+    const c2 = document.createElement("td");
+    c2.className = "txt";
+    c2.textContent = e.textes[j];
+    const c3 = document.createElement("td");
+    c3.className = "act";
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = "Copier";
+    b.setAttribute("aria-label", "Copier le texte : " + e.nom + ", rubrique " + (j + 1));
+    b.addEventListener("click", () => copier(e.textes[j], b));
+    c3.appendChild(b);
+    tr.append(c1, c2, c3);
+    tb.appendChild(tr);
+  });
+
+  t.appendChild(tb);
+  s.append(h, r, t);
+  main.appendChild(s);
+});
+</script>
+</body>
+</html>
